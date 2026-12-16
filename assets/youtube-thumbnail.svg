@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">YouTube controversy analysis</title>
+  <desc id="desc">A play button above a bar chart with one highlighted controversial series.</desc>
+  <rect width="900" height="520" fill="#f3f6fb"/>
+  <rect x="86" y="70" width="728" height="380" rx="24" fill="#ffffff" stroke="#d8d8cf" stroke-width="4"/>
+  <rect x="140" y="112" width="150" height="104" rx="26" fill="#d05b4f"/>
+  <path d="M192 140 L192 188 L236 164 Z" fill="#ffffff"/>
+  <g fill="#245f73">
+    <rect x="360" y="300" width="56" height="100" rx="8"/>
+    <rect x="436" y="260" width="56" height="140" rx="8"/>
+    <rect x="512" y="320" width="56" height="80" rx="8"/>
+    <rect x="588" y="230" width="56" height="170" rx="8" fill="#d05b4f"/>
+    <rect x="664" y="280" width="56" height="120" rx="8"/>
+  </g>
+  <path d="M140 400 H760" stroke="#d8d8cf" stroke-width="4"/>
+  <text x="332" y="150" fill="#202124" font-family="Arial, sans-serif" font-size="30" font-weight="700">controversy</text>
+</svg>
